@@ -1,0 +1,1848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanzer Automated & Security | Gate Motors, CCTV & Electric Fencing Ghana</title>
+    <meta name="description" content="Sanzer Automated & Security Co. Ltd — Ghana's trusted experts in gate motor automation, CCTV installation, electric fencing, garage door automation, and access control. Serving all regions of Ghana and neighboring countries.">
+    <meta name="keywords" content="gate motor Ghana, CCTV installation Accra, electric fence Ghana, garage door automation, Sanzer security, access control Ghana">
+    <meta property="og:title" content="Sanzer Automated & Security Co. Ltd — Ghana">
+    <meta property="og:description" content="Smart automation and security for homes and businesses across Ghana and West Africa.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Preconnect for fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Variables */
+        :root {
+            --bg-primary: #080c14;
+            --bg-secondary: #0f1724;
+            --card-bg: #111827;
+            --card-accent: #1a2540;
+            --electric-blue: #1a6fd4;
+            --bright-cyan: #00d4ff;
+            --purple-hl: #6b3fa0;
+            --gold: #f0b429;
+            --text-primary: #e8eaf2;
+            --text-muted: #8892a4;
+            --wa-green: #25D366;
+            --gradient-primary: linear-gradient(135deg, #4a9fe8, #00d4ff, #9b6dd4);
+            --gradient-button: linear-gradient(90deg, var(--electric-blue), var(--bright-cyan));
+            --border-glow: rgba(0, 212, 255, 0.4);
+            --transition-standard: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Base Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6, .orbitron {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition-standard);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* Utility Classes */
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .text-center { text-align: center; }
+        .text-gradient {
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .section-tag {
+            display: inline-block;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            color: var(--bright-cyan);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .section-tag::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--bright-cyan);
+        }
+
+        .text-center .section-tag::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-heading {
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+
+        .section-sub {
+            font-size: clamp(1.1rem, 2vw, 1.25rem);
+            color: var(--text-muted);
+            max-width: 700px;
+            margin: 0 auto 3rem auto;
+        }
+
+        /* Animations */
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .fade-in-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-on-scroll.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Nav Bar */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: rgba(8, 12, 20, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 212, 255, 0.15);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            transition: var(--transition-standard);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        .nav-logo-box {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .nav-logo-sub {
+            font-size: 9px;
+            color: var(--text-muted);
+            letter-spacing: 0.5px;
+            margin-top: -5px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            position: relative;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--bright-cyan);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0%;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background: var(--bright-cyan);
+            transition: var(--transition-standard);
+        }
+
+        .nav-links a:hover::after, .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--gradient-button);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(26, 111, 212, 0.3);
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary:hover {
+            box-shadow: 0 6px 20px rgba(0, 212, 255, 0.5);
+            transform: translateY(-2px);
+            color: #fff;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--bright-cyan);
+            padding: 12px 28px;
+            border-radius: 4px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border: 1.5px solid rgba(0, 212, 255, 0.4);
+            cursor: pointer;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-outline:hover {
+            background: rgba(0, 212, 255, 0.08);
+            border-color: var(--bright-cyan);
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 100px;
+            background-color: var(--bg-primary);
+            background-image: 
+                radial-gradient(circle at center top, rgba(26, 111, 212, 0.20) 0%, transparent 60%),
+                radial-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+            background-size: 100% 100%, 30px 30px;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            position: relative;
+            z-index: 2;
+            padding: 0 5%;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(0, 212, 255, 0.1);
+            border: 0.5px solid var(--bright-cyan);
+            color: var(--bright-cyan);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.78rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            animation: fadeUp 0.8s ease-out forwards;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 4.5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(180deg, #ffffff 0%, #a2d2ff 50%, var(--bright-cyan) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            opacity: 0;
+            animation: fadeUp 0.8s ease-out 0.2s forwards;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 2vw, 1.25rem);
+            color: var(--text-muted);
+            max-width: 650px;
+            margin: 0 auto 2.5rem auto;
+            line-height: 1.7;
+            font-weight: 300;
+            opacity: 0;
+            animation: fadeUp 0.8s ease-out 0.4s forwards;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            opacity: 0;
+            animation: fadeUp 0.8s ease-out 0.6s forwards;
+        }
+
+        .trust-stats {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            margin-top: 3.5rem;
+            opacity: 0;
+            animation: fadeUp 0.8s ease-out 0.8s forwards;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            color: var(--bright-cyan);
+            font-weight: 700;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .stat-divider {
+            width: 1px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        @media (max-width: 768px) {
+            .trust-stats {
+                gap: 1.5rem;
+            }
+            .stat-divider {
+                display: none;
+            }
+            .stat-item {
+                width: 40%;
+                margin-bottom: 1rem;
+            }
+        }
+
+        /* Brief Intro */
+        .intro-strip {
+            background: var(--bg-secondary);
+            padding: 80px 5%;
+            border-top: 1px solid rgba(255,255,255,0.03);
+            border-bottom: 1px solid rgba(255,255,255,0.03);
+        }
+
+        .intro-text {
+            font-size: clamp(1.1rem, 2vw, 1.3rem);
+            color: var(--text-primary);
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem auto;
+            line-height: 1.8;
+            font-weight: 400;
+        }
+
+        .mini-pillars {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .pillar {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: var(--card-bg);
+            padding: 15px 25px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition-standard);
+        }
+
+        .pillar:hover {
+            border-color: rgba(0, 212, 255, 0.3);
+            transform: translateY(-3px);
+        }
+
+        .pillar-icon {
+            font-size: 1.5rem;
+        }
+
+        .pillar-text {
+            font-size: 1rem;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .pillar-text span {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-group {
+            margin-bottom: 4rem;
+        }
+
+        .group-title {
+            font-size: 1.5rem;
+            color: #fff;
+            margin-bottom: 2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2.5rem 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition-standard);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+            border-color: rgba(0, 212, 255, 0.2);
+        }
+
+        .service-card.featured {
+            background: linear-gradient(145deg, var(--card-bg), var(--card-accent));
+            border-color: rgba(0, 212, 255, 0.25);
+        }
+
+        .service-card.featured:hover {
+            border-color: var(--bright-cyan);
+            box-shadow: 0 15px 35px rgba(0, 212, 255, 0.15);
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--gradient-button);
+            opacity: 0;
+            transition: var(--transition-standard);
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .card-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(240, 180, 41, 0.15);
+            color: var(--gold);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border: 1px solid rgba(240, 180, 41, 0.3);
+        }
+
+        .service-card.featured .card-badge.core {
+            background: rgba(0, 212, 255, 0.15);
+            color: var(--bright-cyan);
+            border-color: rgba(0, 212, 255, 0.3);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 0 10px rgba(255,255,255,0.1));
+        }
+
+        .service-title {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+
+        .service-desc {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .service-features {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 1.5rem;
+        }
+
+        .service-features li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 0.8rem;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        .service-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--bright-cyan);
+            font-weight: bold;
+        }
+
+        /* Why Us Section */
+        .why-us {
+            background-color: var(--bg-secondary);
+        }
+
+        .value-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .value-card {
+            background: var(--bg-primary);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.03);
+            transition: var(--transition-standard);
+        }
+
+        .value-card:hover {
+            background: var(--card-accent);
+            border-color: rgba(107, 63, 160, 0.4);
+        }
+
+        .value-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .value-title {
+            font-size: 1.25rem;
+            color: #fff;
+            margin-bottom: 0.8rem;
+        }
+
+        .value-desc {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        /* Coverage Section */
+        .coverage {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .coverage-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .coverage-text p {
+            font-size: 1.15rem;
+            color: var(--text-primary);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .location-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .loc-tag {
+            background: rgba(0, 212, 255, 0.05);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            color: var(--text-primary);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: var(--transition-standard);
+        }
+
+        .loc-tag:hover {
+            background: rgba(0, 212, 255, 0.15);
+            border-color: var(--bright-cyan);
+        }
+
+        .pull-quote {
+            padding: 1.5rem;
+            border-left: 3px solid var(--bright-cyan);
+            background: rgba(255, 255, 255, 0.02);
+            font-style: italic;
+            color: var(--text-primary);
+            font-size: 1.1rem;
+        }
+
+        .pull-quote span {
+            display: block;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-style: normal;
+        }
+
+        .coverage-visual {
+            position: relative;
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 3rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            text-align: center;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: radial-gradient(circle at center, rgba(0, 212, 255, 0.05) 0%, transparent 70%);
+        }
+
+        .pulse-pin {
+            width: 20px;
+            height: 20px;
+            background: var(--bright-cyan);
+            border-radius: 50%;
+            position: relative;
+        }
+
+        .pulse-pin::before, .pulse-pin::after {
+            content: '';
+            position: absolute;
+            left: -15px;
+            top: -15px;
+            right: -15px;
+            bottom: -15px;
+            border-radius: 50%;
+            border: 2px solid var(--bright-cyan);
+            animation: pulseGlow 2s linear infinite;
+        }
+
+        .pulse-pin::after {
+            animation-delay: 1s;
+        }
+
+        @media (max-width: 992px) {
+            .coverage-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Portfolio */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .portfolio-item {
+            position: relative;
+            border-radius: 8px;
+            overflow: hidden;
+            background: var(--card-bg);
+            aspect-ratio: 4/3;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .portfolio-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+            transition: var(--transition-standard);
+        }
+
+        .portfolio-item:hover .portfolio-icon {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(8, 12, 20, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition-standard);
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .portfolio-item:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-label {
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 600;
+            transform: translateY(20px);
+            transition: var(--transition-standard);
+        }
+
+        .portfolio-item:hover .portfolio-label {
+            transform: translateY(0);
+        }
+
+        .portfolio-note {
+            text-align: center;
+            margin-top: 3rem;
+            padding: 2rem;
+            background: rgba(0, 212, 255, 0.03);
+            border-radius: 8px;
+            border: 1px dashed rgba(0, 212, 255, 0.2);
+        }
+
+        .portfolio-note p {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Lightbox */
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.9);
+            z-index: 2000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .lightbox.active {
+            display: flex;
+        }
+
+        .lightbox-content {
+            background: var(--card-bg);
+            padding: 3rem;
+            border-radius: 12px;
+            border: 1px solid var(--bright-cyan);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            color: #fff;
+            font-size: 2rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background-color: var(--bg-secondary);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--card-bg);
+            padding: 2.5rem 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            font-family: serif;
+            font-size: 5rem;
+            color: rgba(255, 255, 255, 0.05);
+            line-height: 1;
+        }
+
+        .stars {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .test-text {
+            color: var(--text-primary);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .test-author {
+            color: #fff;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .test-author span {
+            display: block;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 400;
+        }
+
+        .trust-statement {
+            text-align: center;
+            max-width: 700px;
+            margin: 4rem auto 0 auto;
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Form Section */
+        .quote-section {
+            background: radial-gradient(circle at center, var(--card-accent) 0%, var(--bg-primary) 100%);
+        }
+
+        .form-card {
+            background: var(--card-bg);
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 3rem;
+            border-radius: 12px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(0, 212, 255, 0.05);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+            font-size: 0.95rem;
+        }
+
+        .form-group label span {
+            color: var(--bright-cyan);
+        }
+
+        .form-control {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 14px 16px;
+            border-radius: 6px;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition-standard);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--bright-cyan);
+            background: rgba(0, 212, 255, 0.02);
+            box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.1);
+        }
+
+        select.form-control {
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238892a4' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 1rem center;
+            background-size: 1em;
+        }
+
+        select.form-control option {
+            background: var(--card-bg);
+            color: #fff;
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .form-message {
+            margin-top: 1.5rem;
+            padding: 15px;
+            border-radius: 6px;
+            text-align: center;
+            display: none;
+            font-weight: 500;
+        }
+
+        .form-message.success {
+            background: rgba(37, 211, 102, 0.1);
+            border: 1px solid var(--wa-green);
+            color: var(--wa-green);
+        }
+
+        .form-message.error {
+            background: rgba(255, 77, 77, 0.1);
+            border: 1px solid #ff4d4d;
+            color: #ff4d4d;
+        }
+
+        @media (max-width: 768px) {
+            .form-card { padding: 2rem 1.5rem; }
+        }
+
+        /* Contact Section */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .contact-card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition-standard);
+        }
+
+        .contact-card:hover {
+            border-color: rgba(255, 255, 255, 0.15);
+            transform: translateY(-3px);
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-label {
+            font-size: 1.1rem;
+            color: #fff;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .contact-value {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .contact-value a {
+            color: var(--bright-cyan);
+        }
+
+        .contact-value a:hover {
+            text-decoration: underline;
+        }
+
+        .wa-cta-container {
+            text-align: center;
+            margin-top: 2rem;
+        }
+
+        .btn-wa-large {
+            display: inline-block;
+            background: var(--wa-green);
+            color: #fff;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            padding: 16px 36px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 25px rgba(37, 211, 102, 0.4);
+            transition: var(--transition-standard);
+        }
+
+        .btn-wa-large:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+            color: #fff;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--bg-secondary);
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 60px 5% 20px 5%;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr;
+            gap: 3rem;
+            max-width: 1280px;
+            margin: 0 auto 3rem auto;
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        .footer-desc {
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .footer-contact p {
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            transition: var(--transition-standard);
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: var(--bright-cyan);
+            transform: translateX(5px);
+        }
+
+        .footer-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-bottom {
+            max-width: 1280px;
+            margin: 0 auto;
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+        }
+
+        /* Floating WA Button */
+        .floating-wa {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            width: 58px;
+            height: 58px;
+            background: var(--wa-green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+            z-index: 9999;
+            transition: var(--transition-standard);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .floating-wa:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(37, 211, 102, 0.7);
+        }
+
+        .floating-wa svg {
+            width: 32px;
+            height: 32px;
+            fill: #fff;
+        }
+
+        /* Mobile Sticky Bottom Bar */
+        .mobile-sticky-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: var(--card-bg);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            z-index: 9998;
+            box-shadow: 0 -5px 15px rgba(0,0,0,0.3);
+        }
+
+        .mobile-sticky-bar a {
+            flex: 1;
+            text-align: center;
+            padding: 15px 0;
+            font-weight: 600;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-call { color: #fff; }
+        .btn-wa { background: var(--wa-green); color: #fff; }
+
+        @media (max-width: 768px) {
+            .nav-links, .navbar .btn-primary { display: none; }
+            .hamburger { display: block; }
+            
+            .nav-links.active {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 85px;
+                left: 0;
+                width: 100%;
+                background: var(--bg-secondary);
+                padding: 20px 5%;
+                border-bottom: 1px solid rgba(0, 212, 255, 0.15);
+                box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            }
+            
+            .floating-wa { bottom: 80px; } /* Move up to clear sticky bar */
+            .mobile-sticky-bar { display: flex; }
+            body { padding-bottom: 60px; } /* Prevent footer hide behind sticky bar */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Section 1: Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo-box" style="display: flex; align-items: center; gap: 15px; flex-direction: row;">
+                <img src="images/logo.jpg" alt="Sanzer Logo" style="height: 75px; width: auto; border-radius: 8px;">
+                <div style="display: flex; flex-direction: column;">
+                    <div class="nav-logo orbitron text-gradient" style="font-size: 1.8rem;">SANZER</div>
+                    <div class="nav-logo-sub" style="font-size: 10px;">Automated & Security Co. Ltd</div>
+                </div>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why Us</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <a href="#contact" class="btn-primary" id="nav-btn">CONTACT US</a>
+            
+            <button class="hamburger" id="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- Section 2: Hero -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">Automation & Security Specialists — Serving All of Ghana</div>
+            <h1 class="orbitron">Secure What Matters Most.<br>Automate the Way You Live.</h1>
+            <p>We design, supply, and install automated gate systems, garage doors, CCTV, electric fencing, and access control for homes and businesses across Ghana.</p>
+            
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">CONTACT US →</a>
+                <a href="https://wa.me/233594495388?text=Hello%20Sanzer!%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" class="btn-outline">💬 CHAT ON WHATSAPP</a>
+            </div>
+
+            <div class="trust-stats fade-in-on-scroll">
+                <div class="stat-item">
+                    <span class="stat-number orbitron" data-target="500">0</span>
+                    <span class="stat-label">+ Projects Completed</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number orbitron" data-target="7">0</span>
+                    <span class="stat-label">Service Categories</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number orbitron">16</span>
+                    <span class="stat-label">Regions Covered</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number orbitron">24/7</span>
+                    <span class="stat-label">Support Available</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 3: Brief Intro -->
+    <section class="intro-strip fade-in-on-scroll">
+        <div class="container">
+            <p class="intro-text">
+                Sanzer Automated & Security Service Ltd was founded by industry professionals with hands-on experience in automation and security. We supply, install, and maintain premium systems across Ghana — and we stand behind every job.
+            </p>
+            <div class="mini-pillars">
+                <div class="pillar">
+                    <div class="pillar-icon"></div>
+                    <div class="pillar-text">Premium Hardware <span>Globally trusted brands</span></div>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-icon"></div>
+                    <div class="pillar-text">Expert Installation <span>Trained & clean finish</span></div>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-icon"></div>
+                    <div class="pillar-text">Nationwide Reach <span>Ghana & beyond</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Services -->
+    <section class="section-padding" id="services">
+        <div class="container">
+            <div class="text-center fade-in-on-scroll">
+                <span class="section-tag">WHAT WE DO</span>
+                <h2 class="section-heading">Complete Automation & Security Solutions</h2>
+                <p class="section-sub">From a single garage door to a fully integrated smart security ecosystem — we design, supply, and install it all.</p>
+            </div>
+
+            <div class="service-group fade-in-on-scroll">
+                <h3 class="group-title orbitron">Automation Solutions</h3>
+                <div class="services-grid">
+                    <div class="service-card featured">
+                        <span class="card-badge">Most Popular</span>
+                        <div class="service-icon"></div>
+                        <h4 class="service-title orbitron">Smart Garage Door Automation</h4>
+                        <p class="service-desc">Control your garage door remotely via phone or remote. Whether you're at home or away, open, close, and monitor your door with ease.</p>
+                        <ul class="service-features">
+                            <li>Remote control & smartphone app access</li>
+                            <li>Anti-crush & safety reversal sensors</li>
+                            <li>Rolling code anti-theft technology</li>
+                            <li>Battery backup — works during power outages</li>
+                            <li>Suitable for single, double & industrial doors</li>
+                            <li>Silent, heavy-duty motors with long lifespan</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card featured">
+                        <span class="card-badge core">Core Service</span>
+                        <div class="service-icon"></div>
+                        <h4 class="service-title orbitron">Automated Gate Motor Systems</h4>
+                        <p class="service-desc">Automate your entrance with a reliable gate motor. Control access from your car, via remote, or through your phone — no need to step outside.</p>
+                        <ul class="service-features">
+                            <li>Sliding and swing gate motor options</li>
+                            <li>GSM module: open gate with a phone call (free!)</li>
+                            <li>Built-in battery backup for load-shedding</li>
+                            <li>Safety beam & loop detector installation</li>
+                            <li>Intercom integration available</li>
+                            <li>Industrial-grade motors for estates & facilities</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"></div>
+                        <h4 class="service-title orbitron">Commercial Roller Shutter Automation</h4>
+                        <p class="service-desc">Automate the opening and closing of your shop, warehouse, or facility shutter with a reliable motor system. Save time, enhance security, and operate with a single click.</p>
+                        <ul class="service-features">
+                            <li>Motorized control for all shutter sizes</li>
+                            <li>Manual override in case of power failure</li>
+                            <li>Ideal for retail shops, banks, and warehouses</li>
+                            <li>Durable and weather-resistant motors</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-group fade-in-on-scroll">
+                <h3 class="group-title orbitron">Security Systems</h3>
+                <div class="services-grid">
+                    <div class="service-card featured">
+                        <span class="card-badge core">Core Service</span>
+                        <div class="service-icon"></div>
+                        <h4 class="service-title orbitron">CCTV Surveillance Systems</h4>
+                        <p class="service-desc">Monitor your property around the clock with HD and IP camera systems. View live feeds from your phone, anywhere in the world.</p>
+                        <ul class="service-features">
+                            <li>Full-HD & 4K camera options</li>
+                            <li>Infrared night vision up to 30–80 meters</li>
+                            <li>Live remote viewing on iOS & Android</li>
+                            <li>DVR/NVR recording with motion detection alerts</li>
+                            <li>Indoor, outdoor, dome, bullet, and PTZ cameras</li>
+                            <li>Cloud storage & on-site backup options</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card featured">
+                        <span class="card-badge core">Core Service</span>
+                        <div class="service-icon"></div>
+                        <h4 class="service-title orbitron">Electric Fencing & Perimeter Security</h4>
+                        <p class="service-desc">Protect your perimeter with a professionally installed electric fence. The system deters intruders and triggers alarms immediately on breach.</p>
+                        <ul class="service-features">
+                            <li>Energizer installation with tamper alert</li>
+                            <li>Alarm siren on fence breach</li>
+                            <li>Compatible with CCTV for combined surveillance</li>
+                            <li>Residential, commercial & industrial grades</li>
+                            <li>Compliant with Ghana Standards Authority specs</li>
+                            <li>Remote arm/disarm capability</li>
+                        </ul>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon"></div>
+                        <h4 class="service-title orbitron">Smart Access Control Systems</h4>
+                        <p class="service-desc">Track who enters your building, when, and from where. Replace traditional keys with biometric, card, or PIN-based entry for offices and facilities.</p>
+                        <ul class="service-features">
+                            <li>Fingerprint biometric readers</li>
+                            <li>Key fob (RFID) & proximity card access</li>
+                            <li>PIN keypad entry systems</li>
+                            <li>Time-stamped entry/exit logs</li>
+                            <li>Multi-door & multi-user management</li>
+                            <li>Integration with gate motors & intercoms</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-group fade-in-on-scroll">
+                <h3 class="group-title orbitron">Fabrication</h3>
+                <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 400px)); justify-content: center;">
+                    <div class="service-card">
+                        <div class="service-icon"></div>
+                        <h4 class="service-title orbitron">Premium Aluminum Fabrication</h4>
+                        <p class="service-desc">We fabricate custom aluminum gates, doors, windows, frames, and railings to your specifications — built to handle Ghana's climate and finished to a high standard.</p>
+                        <ul class="service-features">
+                            <li>Custom gates (sliding, swing, pedestrian)</li>
+                            <li>Aluminum doors and door frames</li>
+                            <li>Casement and louvre windows</li>
+                            <li>Security grilles and railings</li>
+                            <li>Powder-coated finishes in any color</li>
+                            <li>Combined with automation for full smart entry</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Why Choose Sanzer -->
+    <section class="section-padding why-us" id="why-us">
+        <div class="container">
+            <div class="text-center fade-in-on-scroll">
+                <span class="section-tag">WHY SANZER</span>
+                <h2 class="section-heading">The Sanzer Difference</h2>
+                <p class="section-sub">What sets us apart from the rest.</p>
+            </div>
+
+            <div class="value-grid fade-in-on-scroll">
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h4 class="value-title orbitron">Globally Certified Hardware</h4>
+                    <p class="value-desc">We source only internationally certified brands — Came, FAAC, Dahua, Hikvision, and more. Quality you can trust for years.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h4 class="value-title orbitron">Fast, Professional Installation</h4>
+                    <p class="value-desc">Our trained technicians work efficiently and neatly, minimizing disruption and finishing on schedule — every time.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h4 class="value-title orbitron">Nationwide + Cross-Border</h4>
+                    <p class="value-desc">We operate across all 16 regions of Ghana and extend into neighboring West African countries. No job is too far.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h4 class="value-title orbitron">Dedicated After-Sales Support</h4>
+                    <p class="value-desc">Installation is just the beginning. We offer maintenance, system checks, remote troubleshooting, and rapid call-out support.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h4 class="value-title orbitron">Tailored Solutions, Not Packages</h4>
+                    <p class="value-desc">Every property is assessed individually. You get a system designed for your specific layout, budget, and security goals.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h4 class="value-title orbitron">Free On-Site Consultation</h4>
+                    <p class="value-desc">Contact us for a no-cost, no-obligation visit. Our experts assess your property and give you a clear, itemized quote.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Coverage Area -->
+    <section class="section-padding coverage">
+        <div class="container">
+            <div class="text-center fade-in-on-scroll" style="margin-bottom: 4rem;">
+                <span class="section-tag">WHERE WE OPERATE</span>
+                <h2 class="section-heading">Protecting Ghana & Beyond</h2>
+            </div>
+
+            <div class="coverage-content">
+                <div class="coverage-text fade-in-on-scroll">
+                    <p>Based in Ghana, Sanzer operates nationwide across all regions, from the densely developed Greater Accra to the growing commercial hubs of Kumasi, Takoradi, and beyond — reaching as far as neighboring West African countries for large-scale projects.</p>
+                    <p>No matter your location, we come to you.</p>
+
+                    
+
+                    <div class="pull-quote">
+                        "We go wherever security is needed."
+                        <span>— Sanzer Automated & Security Service.Ltd</span>
+                    </div>
+                </div>
+
+                <div class="coverage-visual fade-in-on-scroll">
+                    <div style="position: absolute; inset: 0; background: radial-gradient(circle at center, rgba(0, 212, 255, 0.08) 0%, transparent 70%); opacity: 0.5;"></div>
+                    <div style="text-align: center; position: relative; z-index: 2;">
+                        <h3 class="orbitron" style="font-size: 2rem; color: #fff; margin-bottom: 2rem;">Ghana & West Africa</h3>
+                        <div class="pulse-pin" style="margin: 0 auto;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Portfolio -->
+    <section class="section-padding why-us" id="portfolio">
+        <div class="container">
+            <div class="text-center fade-in-on-scroll">
+                <span class="section-tag">OUR WORK</span>
+                <h2 class="section-heading">Projects That Speak for Themselves</h2>
+                <p class="section-sub">A sample of our aluminum fabrication and installation projects across Ghana.</p>
+            </div>
+
+            <div class="portfolio-grid fade-in-on-scroll">
+                <div class="portfolio-item" onclick="openLightbox('Roller Shutter Automation')">
+                    <img src="images/media__1778959467756.jpg" alt="Roller Shutter Automation" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-label">Roller Shutter<br><span style="font-size: 0.9rem; font-weight: 400; color: var(--bright-cyan);">Automation</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openLightbox('Aluminum Fabrication — Custom Windows')">
+                    <img src="images/media__1778957632391.jpg" alt="Aluminum Fabrication 1" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-label">Aluminum Fabrication<br><span style="font-size: 0.9rem; font-weight: 400; color: var(--bright-cyan);">Custom Windows</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openLightbox('Aluminum Fabrication — Premium Frames')">
+                    <img src="images/media__1778957632403.jpg" alt="Aluminum Fabrication 2" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-label">Aluminum Fabrication<br><span style="font-size: 0.9rem; font-weight: 400; color: var(--bright-cyan);">Premium Frames</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-item" onclick="openLightbox('Aluminum Fabrication — Security Frames')">
+                    <img src="images/media__1778957632439.jpg" alt="Aluminum Fabrication 3" style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;">
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-label">Aluminum Fabrication<br><span style="font-size: 0.9rem; font-weight: 400; color: var(--bright-cyan);">Security Frames</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+            <div style="font-size: 4rem; margin-bottom: 1rem; color: var(--bright-cyan);"></div>
+            <h3 class="orbitron" id="lightbox-title" style="color: #fff; margin-bottom: 1rem;">Project Title</h3>
+            <p style="color: var(--text-muted);">Reach out via WhatsApp to learn more about this project.</p>
+        </div>
+    </div>
+
+    <!-- Section 8: Testimonials -->
+    <section class="section-padding" id="testimonials">
+        <div class="container">
+            <div class="text-center fade-in-on-scroll">
+                <span class="section-tag">CLIENT REVIEWS</span>
+                <h2 class="section-heading">What Our Clients Say</h2>
+                <p class="section-sub">Our work speaks through the satisfaction of every client we serve.</p>
+            </div>
+
+            <div class="testimonial-grid fade-in-on-scroll">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★</div>
+                    <p class="test-text">"I wasn't sure about automation initially, but the Sanzer team changed my mind. They installed my gate motor and CCTV quickly and neatly. The compound feels much more secure now."</p>
+                    <div class="test-author">Ama Boateng<span>Homeowner, East Legon, Accra</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="test-text">"We needed electric fencing and CCTV for our warehouse in Tema. Sanzer finished on time and on budget. When I had a small issue later, they picked up at 7am — that's the kind of service you want."</p>
+                    <div class="test-author">Kwame Asante<span>Operations Manager, Tema Industrial Area</span></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="test-text">"My garage door automation works perfectly. I can open it from my phone before I even get home. The installation is clean — you'd think the motor came with the door."</p>
+                    <div class="test-author">Abena Frimpong<span>Property Developer, Trasacco Valley, Accra</span></div>
+                </div>
+            </div>
+
+            <div class="trust-statement fade-in-on-scroll">
+                Our clients rarely leave written reviews — they send referrals.<br>The majority of our work comes from word-of-mouth recommendations from satisfied customers across Ghana. We let our installations do the talking.
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Section 10: Contact -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <div class="text-center fade-in-on-scroll">
+                <span class="section-tag">CONTACT US</span>
+                <h2 class="section-heading">Get in Touch — We're Ready</h2>
+                <p class="section-sub">Call, WhatsApp, or email us today for a consultation.<br>Our team is available to respond quickly to all enquiries.</p>
+            </div>
+
+            <div class="contact-grid fade-in-on-scroll">
+                <div class="contact-card">
+                    <div class="contact-icon"></div>
+                    <div class="contact-label">Call Us</div>
+                    <div class="contact-value">
+                        <a href="tel:+233594495388">+233 59 449 5388</a><br>
+                        <a href="tel:+233559451949">+233 55 945 1949</a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"></div>
+                    <div class="contact-label">WhatsApp</div>
+                    <div class="contact-value">
+                        <a href="https://wa.me/233594495388" target="_blank">+233 59 449 5388</a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"></div>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">
+                        <a href="mailto:saniebenezer65@gmail.com">saniebenezer65@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"></div>
+                    <div class="contact-label">Operations</div>
+                    <div class="contact-value">Ghana (All Regions) &<br>Neighboring Countries</div>
+                </div>
+            </div>
+
+            <div class="wa-cta-container fade-in-on-scroll">
+                <a href="https://wa.me/233594495388?text=Hello%20Sanzer!%20I%20am%20interested%20in%20your%20automation%20and%20security%20services.%20Please%20assist%20me." target="_blank" class="btn-wa-large">
+                    💬 Chat With Us on WhatsApp Now
+                </a>
+            </div>
+
+            <div class="map-container fade-in-on-scroll" style="margin-top: 4rem; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); height: 400px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d101408.21721532135!2d-0.2608752494879203!3d5.603716766465814!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9084b2b7a773%3A0xbed14ed8650e2dd3!2sAccra%2C%20Ghana!5e0!3m2!1sen!2sus!4v1714413280000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="images/logo.jpg" alt="Sanzer Logo" style="height: 100px; width: auto; border-radius: 8px; margin-bottom: 1.5rem;">
+                <p class="footer-desc">"Automating safety. Securing futures."</p>
+                <div class="footer-contact">
+                    <p> <a href="tel:+233594495388">+233 59 449 5388</a></p>
+                    <p> <a href="tel:+233559451949">+233 55 945 1949</a></p>
+                    <p> <a href="mailto:saniebenezer65@gmail.com">saniebenezer65@gmail.com</a></p>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="orbitron">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">→ Services</a></li>
+                    <li><a href="#why-us">→ Why Choose Us</a></li>
+                    <li><a href="#portfolio">→ Portfolio</a></li>
+                    <li><a href="#testimonials">→ Testimonials</a></li>
+                    <li><a href="#contact">→ Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4 class="orbitron">Operating Regions</h4>
+                <p class="footer-text">Ghana — All 16 Regions<br>+ Neighboring West African Countries</p>
+                <div style="height: 1px; background: rgba(255,255,255,0.1); margin: 15px 0;"></div>
+                <h4 class="orbitron" style="margin-bottom: 0.5rem; font-size: 1rem;">Business Hours</h4>
+                <p class="footer-text" style="margin-bottom: 0;">Mon–Sat: 7:00AM – 6:00PM<br>Sun: By Appointment Only</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            © 2026 Sanzer Automated & Security Service Ltd. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/233594495388" target="_blank" class="floating-wa" title="Chat with us on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zM223.9 413.6c-33.6 0-66.5-9-95.2-26.1l-6.8-4-70.8 18.6 18.9-69-4.4-7c-18.8-30-28.7-64.6-28.7-100.1 0-103.5 84.3-187.8 188-187.8 50.1 0 97.2 19.5 132.6 55 35.4 35.4 55 82.5 55 132.6 0 103.6-84.4 187.8-188 187.8zm103.4-141.2c-5.7-2.8-33.6-16.6-38.8-18.5-5.2-1.9-9-2.8-12.8 2.8-3.8 5.7-14.7 18.5-18 22.3-3.3 3.8-6.6 4.3-12.3 1.4-5.7-2.8-24-8.8-45.7-28.1-16.9-15.1-28.3-33.8-31.6-39.5-3.3-5.7-.4-8.8 2.5-11.6 2.6-2.6 5.7-6.6 8.5-9.9 2.8-3.3 3.8-5.7 5.7-9.5 1.9-3.8.9-7.1-.5-9.9-1.4-2.8-12.8-30.8-17.5-42.2-4.6-11.1-9.3-9.6-12.8-9.8-3.3-.2-7.1-.2-10.9-.2-3.8 0-10 1.4-15.2 7.1-5.2 5.7-20 19.5-20 47.1 0 27.6 20.4 54.4 23.3 58.2 2.8 3.8 39.6 60.5 95.9 84.8 13.4 5.8 23.9 9.2 32 11.8 13.4 4.3 25.6 3.7 35.3 2.2 10.9-1.7 33.6-13.7 38.3-27 4.7-13.3 4.7-24.8 3.3-27.1-1.4-2.3-5.2-3.8-10.9-6.6z"/></svg>
+    </a>
+
+    <!-- Mobile Sticky Bar -->
+    <div class="mobile-sticky-bar">
+        <a href="tel:+233594495388" class="btn-call"> Call Now</a>
+        <a href="https://wa.me/233594495388" target="_blank" class="btn-wa">WhatsApp</a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // 1. Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    navLinks.classList.remove('active');
+                }
+            });
+        });
+
+        // 2. Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.style.background = 'rgba(8, 12, 20, 0.98)';
+                navbar.style.boxShadow = '0 4px 20px rgba(0,0,0,0.5)';
+            } else {
+                navbar.style.background = 'rgba(8, 12, 20, 0.92)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // 3. Scroll Animations (Intersection Observer)
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    
+                    // Trigger counter animation if it's the stats row
+                    if (entry.target.classList.contains('trust-stats')) {
+                        startCounters();
+                    }
+                    
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-on-scroll').forEach(el => {
+            observer.observe(el);
+        });
+
+        // 4. Counter Animation
+        let countersStarted = false;
+        function startCounters() {
+            if (countersStarted) return;
+            countersStarted = true;
+            
+            const counters = document.querySelectorAll('.stat-number[data-target]');
+            const speed = 200; // lower is faster
+
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 20);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        }
+
+        // 5. Active Link Highlighting
+        const sections = document.querySelectorAll('section, header');
+        const navItems = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navItems.forEach(li => {
+                li.classList.remove('active');
+                if (li.getAttribute('href') === `#${current}`) {
+                    li.classList.add('active');
+                }
+            });
+        });
+
+        // 6. Lightbox Functionality
+        const lightbox = document.getElementById('lightbox');
+        const lightboxTitle = document.getElementById('lightbox-title');
+
+        function openLightbox(title) {
+            lightboxTitle.innerText = title;
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close lightbox on outside click
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+    </script>
+</body>
+</html>
